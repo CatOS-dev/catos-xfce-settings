@@ -1,0 +1,51 @@
+[Configuration]
+; 背景透明度设置 - 使用第一个配置的75%透明度，比92%更美观
+BackgroundDarkness=0.750000
+MiscSearchDialogOpacity=100
+MiscShowUnsafePasteDialog=FALSE
+BackgroundMode=TERMINAL_BACKGROUND_TRANSPARENT
+
+; 自定义shell设置 - 使用fish作为默认shell
+CommandLoginShell=FALSE
+MiscDefaultCommand=/usr/bin/fish
+
+; 标签页和界面设置
+MiscAlwaysShowTabs=FALSE
+MiscBell=FALSE
+MiscBellUrgent=FALSE
+MiscBordersDefault=TRUE
+MiscCursorBlinks=FALSE
+MiscCursorShape=TERMINAL_CURSOR_SHAPE_BLOCK
+
+; 窗口尺寸 - 保持第二个配置的更大尺寸
+MiscDefaultGeometry=115x25
+MiscInheritGeometry=FALSE
+
+; 菜单栏设置 - 保持第二个配置的隐藏菜单栏，更简洁
+MiscMenubarDefault=FALSE
+MiscMouseAutohide=FALSE
+MiscMouseWheelZoom=TRUE
+MiscToolbarDefault=FALSE
+MiscConfirmClose=TRUE
+MiscCycleTabs=TRUE
+MiscTabCloseButtons=TRUE
+MiscTabCloseMiddleClick=TRUE
+MiscTabPosition=GTK_POS_TOP
+MiscHighlightUrls=TRUE
+MiscMiddleClickOpensUri=FALSE
+MiscCopyOnSelect=FALSE
+MiscShowRelaunchDialog=TRUE
+MiscRewrapOnResize=TRUE
+MiscUseShiftArrowsToScroll=FALSE
+MiscSlimTabs=FALSE
+MiscNewTabAdjacent=FALSE
+
+; 滚动设置 - 结合两者优点，使用更大的缓冲区
+ScrollingUnlimited=FALSE
+ScrollingLines=99999
+ScrollingBar=TERMINAL_SCROLLBAR_NONE
+
+; 字体设置 - 使用 JetBrains Mono Nerd Font
+FontName=JetBrains Mono Nerd Font 12
+
+ColorPreset=nord
