@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Set Initial XFCE Wallpaper
+Comment=Sets the default XFCE wallpaper on first login and then removes this entry.
+Exec=sh -c "$HOME/.config/autostart-scripts/set-wallpaper-once.sh && rm $HOME/.config/autostart/set-wallpaper-once.desktop"
+Terminal=false
+Hidden=false
