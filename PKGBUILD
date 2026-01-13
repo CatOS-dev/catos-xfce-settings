@@ -1,8 +1,9 @@
 pkgname=catos-xfce-settings
-pkgver=1.0
-pkgrel=2
+pkgver=2.0
+pkgrel=1
 pkgdesc="Default XFCE settings for CatOS"
 arch=('any')
+depends=('catos-branding')
 url="https://example.com/catos-xfce-settings"
 license=('GPL')
 install="${pkgname}.install"
