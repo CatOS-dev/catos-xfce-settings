@@ -1,6 +1,6 @@
 pkgname=catos-xfce-settings
 pkgver=2.0
-pkgrel=1
+pkgrel=2
 pkgdesc="Default XFCE settings for CatOS"
 arch=('any')
 depends=('catos-branding')
