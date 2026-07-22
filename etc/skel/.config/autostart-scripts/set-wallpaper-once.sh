@@ -1,5 +1,5 @@
 #!/bin/bash
-WALLPAPER_PATH="/usr/share/backgrounds/xfce/catos.png"
+WALLPAPER_PATH="/usr/share/backgrounds/catos/catos-light.png"
 IMAGE_STYLE="5" # 5=Zoom, 4=Scaled, 3=Stretched, 2=Tiled, 1=Centered
 
 

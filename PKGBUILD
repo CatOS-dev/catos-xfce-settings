@@ -6,7 +6,6 @@ arch=('any')
 depends=('catos-branding')
 url="https://example.com/catos-xfce-settings"
 license=('GPL')
-install="${pkgname}.install"
 source=("$pkgname::git+file://$PWD")
 sha256sums=('SKIP')
 
