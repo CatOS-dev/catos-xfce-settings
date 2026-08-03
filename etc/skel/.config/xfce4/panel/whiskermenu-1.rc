@@ -1,6 +1,6 @@
-favorites=xfce4-web-browser.desktop,xfce4-terminal.desktop,ristretto.desktop,org.xfce.Parole.desktop,epdfview.desktop,galculator.desktop,thunar.desktop,xfce4-taskmanager.desktop,xfce-settings-manager.desktop,pavucontrol.desktop,cachyos-hello.desktop
+favorites=xfce4-web-browser.desktop,xfce4-terminal.desktop,ristretto.desktop,org.xfce.Parole.desktop,galculator.desktop,thunar.desktop,xfce4-taskmanager.desktop,xfce-settings-manager.desktop,pavucontrol.desktop,catos-hello.desktop
 recent=thunar.desktop,xfce4-taskmanager.desktop,xfce4-terminal.desktop
-button-icon=catos
+button-icon=catos-logo
 button-single-row=false
 show-button-title=false
 show-button-icon=true
